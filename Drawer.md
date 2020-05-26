@@ -1,4 +1,4 @@
-# Drawers
+# Drawer
 Displays a left side or right side drawer, based on the Bootstrap modal implementation.
 
 # Remote drawers
